@@ -1,0 +1,1 @@
+![db_schema](https://darebnb.s3.us-east-2.amazonaws.com/darebnb.png)
